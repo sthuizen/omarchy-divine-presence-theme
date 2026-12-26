@@ -4,7 +4,13 @@ A dark Omarchy theme with 90 biblical wallpapers for a 3∶2 display. The openin
 
 [Browse the gallery](GALLERY.md) · [Find a passage](PASSAGES.md) · [Explore the palette](PALETTE.md) · [Read the opening six](Opening-six.txt)
 
-[![Holy Ground](gallery/01.webp)](backgrounds/01-Holy-Ground.webp) [![The Fourth in the Furnace](gallery/04.webp)](backgrounds/04-The-Fourth-in-the-Furnace.webp)
+![Holy Ground on a Framework 13 desktop](preview.png)
+
+## A terminal in the evening light
+
+Foot displays the first six readings and the sixteen terminal colours against *Bright Morning Star*. Both screenshots were captured on a Framework 13 running Omarchy 4.6.3-1 at 2256 × 1504 with 2× scaling.
+
+![Foot with the Divine Presence palette and Bright Morning Star](gallery/terminal.png)
 
 ## Install
 
@@ -40,6 +46,12 @@ Choose a different installed theme first. This example uses the bundled Starship
 omarchy theme set starship
 omarchy theme remove divine-presence
 ```
+
+## Compatibility checks
+
+On the Framework, all 23 Omarchy templates rendered. The bar, menu, notifications, app grid and Foot were checked on screen. Aether loaded the expected Neovim colours. The lock and VS Code configurations were inspected without locking the session or launching VS Code.
+
+Wallpaper Rotation 1.1.0 enumerated all 90 files. Its controller advanced from 89 to 90, wrapped to 01 and chose a different scene in shuffle mode. These checks used the live desktop with isolated plugin settings and no persistent plugin timer.
 
 ## Image quality and provenance
 
