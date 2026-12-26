@@ -55,8 +55,8 @@ Wallpaper Rotation 1.1.0 enumerated all 90 files. Its controller advanced from 8
 
 ## Image quality and provenance
 
-All 90 WebP files decode at 2256 × 1504. Scenes 01–06 were generated individually. Scenes 07–90 were separated from four-image sheets and enlarged. Expect softer fine detail and recurring poses in the later scenes, especially the riders in 82–85. A few stained-glass images retain narrow dark outer edges. All original exports are preserved. Other display ratios may crop the compositions.
+All 90 WebP files decode at 2256 × 1504. Scenes 01–06 were generated individually. Scene 12, *Jacob’s Stairway*, was redrawn individually at 1536 × 1024 and enlarged for the Framework display. Three angels face the light, each with both wings visible. Scenes 07–11 and 13–90 were separated from four-image sheets and enlarged. Expect softer fine detail and recurring poses in the later scenes, especially the riders in 82–85. A few stained-glass images retain narrow dark outer edges. The original version of scene 12 remains in Git history. Other display ratios may crop the compositions.
 
 The artwork was generated with ChatGPT under the direction of sthuizen. Material names describe the visual treatment. Scripture references and interpretations accompany the artwork without reproducing a Bible translation. See [licensing](LICENSE).
 
-To verify the palette and original exports, run `sha256sum -c SHA256SUMS` in the repository root.
+To verify the palette and wallpaper files, run `sha256sum -c SHA256SUMS` in the repository root.
