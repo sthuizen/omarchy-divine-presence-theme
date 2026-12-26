@@ -55,7 +55,19 @@ Wallpaper Rotation 1.1.0 enumerated all 90 files. Its controller advanced from 8
 
 ## Image quality and provenance
 
-All 90 WebP files decode at 2256 × 1504. Scenes 01–06 were generated individually. Scene 12, *Jacob’s Stairway*, was redrawn individually at 1536 × 1024 and enlarged for the Framework display. Three angels face the light, each with both wings visible. Scenes 07–11 and 13–90 were separated from four-image sheets and enlarged. Expect softer fine detail and recurring poses in the later scenes, especially the riders in 82–85. A few stained-glass images retain narrow dark outer edges. The original version of scene 12 remains in Git history. Other display ratios may crop the compositions.
+All 90 WebP wallpapers are 2256 × 1504. Scenes 01–06 were generated individually. Eleven later scenes were redrawn individually at 1536 × 1024 and enlarged for the Framework display. The other 73 were separated from four-image sheets and enlarged. Fine details in those scenes can look softer. Some stained-glass pieces retain narrow dark outer edges. Displays with different proportions may crop the compositions.
+
+### Artwork revisions
+
+| Scenes | Changes |
+|---|---|
+| 09, 12, 24, 38, 43, 76, 80 | Reframed the angels to show both wings. Some scenes use fewer figures so each silhouette is clear. |
+| 13 · Wrestling at Peniel | Separated the wrestlers’ arms and gave each a distinct grip. |
+| 73 · Great High Priest | Removed the misplaced jewelled breastplate from the back of the robe. |
+| 78 · First and Last | Arranged seven lampstands around the figures. See Revelation 1:12–17. |
+| 82 · Faithful and True | Corrected the white horse’s forelegs and hooves. |
+
+The [gallery](GALLERY.md) shows the revised images. The earlier versions remain in Git history.
 
 The artwork was generated with ChatGPT under the direction of sthuizen. Material names describe the visual treatment. Scripture references and interpretations accompany the artwork without reproducing a Bible translation. See [licensing](LICENSE).
 
